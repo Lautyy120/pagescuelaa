@@ -20,6 +20,5 @@ npm run build
 ```
 
 ## Notas
-- Las imágenes `Escudo.png`, `patio.jpg` y `ET35 Frente.png` están en `public/`. Sustituílas por tus originales si tenés versiones de mayor calidad.
-- Deploy recomendado: Vercel o Netlify (conectar al repo y desplegar).
+- Las imágenes `Escudo.png`, `patio.jpg` y `ET35 Frente.png` están en `public/`.
 
